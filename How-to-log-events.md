@@ -1,5 +1,6 @@
 ## Logging normal events
 (for testing purposes, **`<serverAddress>/log/debug`** will provide a form where you can POST this information)
+
 POST the following to **`<serverAddress>/log/add/`**
 * **platform**
  * eg "Linux"
