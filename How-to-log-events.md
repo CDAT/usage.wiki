@@ -26,6 +26,7 @@ POST the following to **`<serverAddress>/log/add/`**
 
 ## Logging errors
 (for testing purposes, **`<serverAddress>/log/debugerr`** will provide a form where you can POST this information)
+
 POST the following to **`<serverAddress>/log/add/`**
 * **platform**
  * eg "Linux"
