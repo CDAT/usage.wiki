@@ -53,7 +53,7 @@ POST the following to **`<serverAddress>/log/error/`**
  * eg "FATAL"
  * max length: 10 characters
  * note: severity will always be converted into all caps before being stored
- * ERROR and FATAL severity errors should always be logged. I'm not sure if you wan to log the others (DEBUG, INFO, and WARNING) but it is possible.
+ * ERROR and FATAL severity errors should always be logged. I'm not sure if you want to log the others (DEBUG, INFO, and WARNING) but it is possible without making any changes.
 * **stack_trace**
  * max length: no limit
 * **comments**
