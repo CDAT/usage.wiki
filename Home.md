@@ -1,1 +1,1 @@
-Welcome to the usage wiki!
+[[How to log events|How-to-log-events]]
