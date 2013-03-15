@@ -67,6 +67,7 @@ POST the following to **`<serverAddress>/log/error/`**
 ## Python example
 
 Logging a normal action:
+
     >>> import hashlib, os, urllib, urllib2
     >>>
     >>> # Create a dictionary with all 7 required pieces of information...
@@ -90,4 +91,4 @@ Logging a normal action:
     >>> result.code == 200
     True
     >>>
-    >>> # 200 == success, 404 == failure
+    >>> # 200 == success, so we know it worked.
