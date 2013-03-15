@@ -68,7 +68,10 @@ POST the following to **`<serverAddress>/log/error/`**
 
 Logging a normal action:
 
-    >>> import hashlib, os, urllib, urllib2
+    >>> import hashlib
+    >>> import os
+    >>> import urllib # because urllib2 doesn't have a urlencode()
+    >>> import urllib2
     >>>
     >>> # Create a dictionary with all 7 required pieces of information...
     >>> data = {}
