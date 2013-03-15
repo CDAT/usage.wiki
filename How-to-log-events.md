@@ -70,14 +70,15 @@ Logging a normal action:
 
     >>> import hashlib
     >>> import os
+    >>> import platform # platform.uname() is more portable than os.uname(), apparently
     >>> import urllib # because urllib2 doesn't have a urlencode()
     >>> import urllib2
     >>>
     >>> # Create a dictionary with all 7 required pieces of information...
     >>> data = {}
-    >>> data['platform'] = os.uname()[0]
-    >>> data['platform_version'] = os.uname()[2]`
-    >>> data['hashed_hostname'] = hashlib.sha1(os.uname()[1]).hexdigest()
+    >>> data['platform'] = platform.uname()[0]
+    >>> data['platform_version'] = platform.uname()[2]`
+    >>> data['hashed_hostname'] = hashlib.sha1(platform.uname()[1]).hexdigest()
     >>> data['hashed_username'] = hashlib.sha1(os.getlogin()).hexdigest()
     >>> data['suruce'] = 'UV-CDAT'
     >>> data['source_version'] = '1.2.0'
