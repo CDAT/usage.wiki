@@ -61,3 +61,33 @@ POST the following to **`<serverAddress>/log/error/`**
  * max length: no limit
 * **execution_log**
  * max length: no limit
+
+
+
+## Python example
+
+Logging a normal action:
+    >>> import hashlib, os, urllib, urllib2
+    >>>
+    >>> # Create a dictionary with all 7 required pieces of information...
+    >>> data = {}
+    >>> data['platform'] = os.uname()[0]
+    >>> data['platform_version'] = os.uname()[2]`
+    >>> data['hashed_hostname'] = hashlib.sha1(os.uname()[1]).hexdigest()
+    >>> data['suruce'] = 'UV-CDAT'
+    >>> data['source_version'] = '1.2.0'
+    >>> data['action'] = 'testing'
+    >>> data['hashed_username'] = hashlib.sha1(os.getlogin()).hexdigest()
+    >>>
+    >>> # Let's look at our data now...
+    >>> data
+    {'source': 'UV-CDAT', 'hashed_hostname': 'a5476d50e2c3f73ff3f289918d27774df46dd3ec', 'platform_version': '2.6.32-358.el6.x86_64', 'platform': 'Linux', 'hashed_username': 'bbd6122c60d8cc71b1d1fd89602c6bd57df72750', 'source_version': '1.2.0', 'action': 'testing'}
+    >>>
+    >>> # looks good, let's POST it to the server
+    >>> result = urllib2.urlopen("http://127.0.0.1:8000/log/add/", urllib.urlencode(data))
+    >>>
+    >>> # let's see if it worked
+    >>> result.code == 200
+    True
+    >>>
+    >>> # 200 == success, 404 == failure
