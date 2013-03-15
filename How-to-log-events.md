@@ -1,4 +1,4 @@
-Please note that you will get a 404 if you do not POST _all_ of the required information for the type of log event you are trying to submit. Required information is denoted by a * below. That means you should POST 7 things for a normal log event and 6 for an error event. If a particular piece of data is not present, submit an empty string instead.
+Please note that you will get a 404 if you do not POST _all_ of the required information for the type of log event you are trying to submit. Required information is denoted by a * below. That means you should POST exactly 7 things for a normal log event and _at least_ 6 for an error event. If a particular piece of data is not present, submit an empty string instead.
 
 ## Logging normal events
 (for testing purposes, **`<serverAddress>/log/debug`** will provide a form where you can POST this information)
