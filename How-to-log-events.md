@@ -1,49 +1,53 @@
+Please note that you will get a 404 if you do not POST _all_ of the required information for the type of log event you are trying to submit. Required information is denoted by a * below. That means you should POST 7 things for a normal log event and 6 for an error event. If a particular piece of data is not present, submit an empty string instead.
+
 ## Logging normal events
 (for testing purposes, **`<serverAddress>/log/debug`** will provide a form where you can POST this information)
 
 POST the following to **`<serverAddress>/log/add/`**
-* **platform**
+* **platform***
  * eg "Linux"
  * max length: 30 characters
-* **platform_version**
+* **platform_version***
  * eg "2.6.32-358.el6.x86_64"
  * max length: 10 characters
-* **source**
+* **source***
  * eg "UV-CDAT"
  * max length: 12 characters
-* **source_version**
+* **source_version***
  * eg "1.2.0"
  * max length: 10 characters
-* **action**
+* **action***
  * eg "started UV-CDAT"
  * max length: 36 characters
-* **hashed_username**
+* **hashed_username***
  * SHA-1 hash of the username
  * 40 characters
-* **hashed_hostname**
+* **hashed_hostname***
  * SHA-1 hash of the hostname
  * 40 characters
+
+(* = required parameter. If you forget one of these, you'll get a 404.)
 
 ## Logging errors
 (for testing purposes, **`<serverAddress>/log/debugerr`** will provide a form where you can POST this information)
 
 POST the following to **`<serverAddress>/log/error/`**
-* **platform**
+* **platform***
  * eg "Linux"
  * max length: 30 characters
-* **platform_version**
+* **platform_version***
  * eg "2.6.32-358.el6.x86_64"
  * max length: 10 characters
-* **source**
+* **source***
  * eg "UV-CDAT"
  * max length: 12 characters
-* **source_version**
+* **source_version***
  * eg "1.2.0"
  * max length: 10 characters
-* **hashed_username**
+* **hashed_username***
  * SHA-1 hash of the username
  * 40 characters
-* **hashed_hostname**
+* **hashed_hostname***
  * SHA-1 hash of the hostname
  * 40 characters
 * **description**
@@ -62,6 +66,7 @@ POST the following to **`<serverAddress>/log/error/`**
 * **execution_log**
  * max length: no limit
 
+(* = required parameter. If you forget one of these, you'll get a 404.)
 
 
 ## Python example
