@@ -70,8 +70,8 @@ Logging a normal action:
 
     >>> import hashlib
     >>> import os
-    >>> import platform # platform.uname() is more portable than os.uname(), apparently
-    >>> import urllib # because urllib2 doesn't have a urlencode()
+    >>> import platform # platform.uname() is more portable than os.uname(), or so I've been told
+    >>> import urllib   # because urllib2 doesn't have a urlencode()
     >>> import urllib2
     >>>
     >>> # Create a dictionary with all 7 required pieces of information...
