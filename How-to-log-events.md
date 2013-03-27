@@ -25,6 +25,12 @@ POST the following to **`<serverAddress>/log/add/`**
 * **hashed_hostname***
  * SHA-1 hash of the hostname
  * 40 characters
+* **sleep**
+ * OPTIONAL (Defaults to 30 minutes if unspecified.)
+ * The number of minutes for which duplicate requests should be ignored.
+ * A duplicate request is defined as one where the `user`, `machine`, `netInfo`, `source`, and `action` are all the same.
+ * To clarify,`sleep` applies to the current log event. This means when you log an event with `sleep=5`, it will look back in time 5 minutes for any identical log events before writing to the DB.
+ * Can be set to 0 to force the event to be recorded, regardless of recent identical events.
 
 (* = required parameter. If you forget one of these, you'll get a 404.)
 
@@ -65,6 +71,12 @@ POST the following to **`<serverAddress>/log/add/error/`**
  * max length: no limit
 * **execution_log**
  * max length: no limit
+* **sleep**
+ * OPTIONAL (Defaults to 30 minutes if unspecified.)
+ * The number of minutes for which duplicate requests should be ignored.
+ * A duplicate request is defined as one where the `user`, `machine`, `netInfo`, `source`, and `action` are all the same.
+ * To clarify,`sleep` applies to the current log event. This means when you log an event with `sleep=5`, it will look back in time 5 minutes for any identical log events before writing to the DB.
+ * Can be set to 0 to force the event to be recorded, regardless of recent identical events.
 
 (* = required parameter. If you forget one of these, you'll get a 404.)
 
