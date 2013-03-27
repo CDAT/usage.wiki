@@ -31,7 +31,7 @@ POST the following to **`<serverAddress>/log/add/`**
 ## Logging errors
 (for testing purposes, **`<serverAddress>/log/debugerr`** will provide a form where you can POST this information)
 
-POST the following to **`<serverAddress>/log/error/`**
+POST the following to **`<serverAddress>/log/add/error/`**
 * **platform***
  * eg "Linux"
  * max length: 30 characters
