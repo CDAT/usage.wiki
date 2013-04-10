@@ -3,7 +3,7 @@ Please note that you will get a 404 if you do not POST _all_ of the required inf
 ## Logging normal events
 (for testing purposes, http://uvcdat.llnl.gov/UVCDATUsage/log/debug will provide a form where you can POST this information. If you get a 404, make sure `Debug = True` in your `live/settings.py`. Please note that `Debug = False` on the production server, so you will have to run the project locally if you wish to use the debug pages.)
 
-POST the following to `http://uvcdat.llnl.gov/UVCDATUsage/log/add/`
+POST the following to http://uvcdat.llnl.gov/UVCDATUsage/log/add/
 * **platform***
  * eg "Linux"
  * max length: 30 characters
@@ -35,9 +35,9 @@ POST the following to `http://uvcdat.llnl.gov/UVCDATUsage/log/add/`
 (* = required parameter. If you forget one of these, you'll get a 404.)
 
 ## Logging errors
-(for testing purposes, `http://uvcdat.llnl.gov/UVCDATUsage/log/debugerr` will provide a form where you can POST this information. If you get a 404, make sure `Debug = True` in your `live/settings.py`. Please note that `Debug = False` on the production server, so you will have to run the project locally if you wish to use the debug pages.)
+(for testing purposes, http://uvcdat.llnl.gov/UVCDATUsage/log/debugerr will provide a form where you can POST this information. If you get a 404, make sure `Debug = True` in your `live/settings.py`. Please note that `Debug = False` on the production server, so you will have to run the project locally if you wish to use the debug pages.)
 
-POST the following to `http://uvcdat.llnl.gov/UVCDATUsage/log/add/error/`
+POST the following to http://uvcdat.llnl.gov/UVCDATUsage/log/add/error/
 * **platform***
  * eg "Linux"
  * max length: 30 characters
