@@ -1,9 +1,9 @@
 Please note that you will get a 404 if you do not POST _all_ of the required information for the type of log event you are trying to submit. Required information is denoted by a * below. That means you should POST exactly 7 things for a normal log event and _at least_ 6 for an error event. If a particular piece of data is not present, submit an empty string instead.
 
 ## Logging normal events
-(for testing purposes, **`<serverAddress>/log/debug`** will provide a form where you can POST this information. If you get a 404, make sure `Debug = True` in your `live/settings.py`. Please note that `Debug = False` on the production server, so you will have to run the project locally if you wish to use the debug pages.)
+(for testing purposes, `<serverAddress>/log/debug` will provide a form where you can POST this information. If you get a 404, make sure `Debug = True` in your `live/settings.py`. Please note that `Debug = False` on the production server, so you will have to run the project locally if you wish to use the debug pages.)
 
-POST the following to **`<serverAddress>/log/add/`**
+POST the following to `<serverAddress>/log/add/`
 * **platform***
  * eg "Linux"
  * max length: 30 characters
@@ -35,9 +35,9 @@ POST the following to **`<serverAddress>/log/add/`**
 (* = required parameter. If you forget one of these, you'll get a 404.)
 
 ## Logging errors
-(for testing purposes, **`<serverAddress>/log/debugerr`** will provide a form where you can POST this information. If you get a 404, make sure `Debug = True` in your `live/settings.py`. Please note that `Debug = False` on the production server, so you will have to run the project locally if you wish to use the debug pages.)
+(for testing purposes, `<serverAddress>/log/debugerr` will provide a form where you can POST this information. If you get a 404, make sure `Debug = True` in your `live/settings.py`. Please note that `Debug = False` on the production server, so you will have to run the project locally if you wish to use the debug pages.)
 
-POST the following to **`<serverAddress>/log/add/error/`**
+POST the following to `<serverAddress>/log/add/error/`
 * **platform***
  * eg "Linux"
  * max length: 30 characters
