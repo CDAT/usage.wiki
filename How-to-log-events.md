@@ -6,19 +6,19 @@ Please note that you will get a 404 if you do not POST _all_ of the required inf
 POST the following to http://uvcdat.llnl.gov/UVCDATUsage/log/add/
 * **platform***
  * eg "Linux"
- * max length: 30 characters
+ * max length: 32 characters
 * **platform_version***
  * eg "2.6.32-358.el6.x86_64"
- * max length: 10 characters
+ * max length: 16 characters
 * **source***
  * eg "UV-CDAT"
- * max length: 12 characters
+ * max length: 16 characters
 * **source_version***
  * eg "1.2.0"
- * max length: 10 characters
+ * max length: 64 characters
 * **action***
  * eg "started UV-CDAT"
- * max length: 36 characters
+ * max length: 64 characters
 * **hashed_username***
  * SHA-1 hash of the username
  * 40 characters
@@ -26,7 +26,7 @@ POST the following to http://uvcdat.llnl.gov/UVCDATUsage/log/add/
  * SHA-1 hash of the hostname
  * 40 characters
 * **sleep**
- * OPTIONAL (Defaults to 30 minutes if unspecified.)
+ * OPTIONAL (Defaults to 60 minutes if unspecified.)
  * The number of minutes for which duplicate requests should be ignored.
  * A duplicate request is defined as one where the `user`, `machine`, `netInfo`, `source`, and `action` are all the same.
  * To clarify,`sleep` applies to the current log event. This means when you log an event with `sleep=5`, it will look back in time 5 minutes for any identical log events before writing to the DB.
@@ -40,16 +40,16 @@ POST the following to http://uvcdat.llnl.gov/UVCDATUsage/log/add/
 POST the following to http://uvcdat.llnl.gov/UVCDATUsage/log/add/error/
 * **platform***
  * eg "Linux"
- * max length: 30 characters
+ * max length: 32 characters
 * **platform_version***
  * eg "2.6.32-358.el6.x86_64"
- * max length: 10 characters
+ * max length: 16 characters
 * **source***
  * eg "UV-CDAT"
- * max length: 12 characters
+ * max length: 16 characters
 * **source_version***
  * eg "1.2.0"
- * max length: 10 characters
+ * max length: 64 characters
 * **hashed_username***
  * SHA-1 hash of the username
  * 40 characters
@@ -61,7 +61,7 @@ POST the following to http://uvcdat.llnl.gov/UVCDATUsage/log/add/error/
  * max length: no limit
 * **severity**
  * eg "FATAL"
- * max length: 10 characters
+ * max length: 8 characters
  * note: severity will always be converted into all caps before being stored
  * ERROR and FATAL severity errors should always be logged. I'm not sure if you want to log the others (DEBUG, INFO, and WARNING) but it is possible without making any changes.
 * **stack_trace**
@@ -72,7 +72,7 @@ POST the following to http://uvcdat.llnl.gov/UVCDATUsage/log/add/error/
 * **execution_log**
  * max length: no limit
 * **sleep**
- * OPTIONAL (Defaults to 30 minutes if unspecified.)
+ * OPTIONAL (Defaults to 60 minutes if unspecified.)
  * The number of minutes for which duplicate requests should be ignored.
  * A duplicate request is defined as one where the `user`, `machine`, `netInfo`, `source`, and `action` are all the same.
  * To clarify,`sleep` applies to the current log event. This means when you log an event with `sleep=5`, it will look back in time 5 minutes for any identical log events before writing to the DB.
