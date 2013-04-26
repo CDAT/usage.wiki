@@ -7,8 +7,7 @@
             ["DE", 1]
         ]
     }
-
-legend: ["2 letter country code", count]  
+ 
 
 ### Last 3 days:  
 `uv-cdat.llnl.gov/UVCDATUsage/log/json/country/?days=3`
@@ -18,8 +17,6 @@ legend: ["2 letter country code", count]
             ["DE", 1]
         ]
     }
-
-legend: ["2 letter country code", count]
 
 
 
@@ -37,7 +34,6 @@ legend: ["2 letter country code", count]
         ]
     }
 
-legend: ["domain name", count]
 
 ### Last 1 day:
 `http://uv-cdat.llnl.gov/UVCDATUsage/log/json/domain/?days=1`
