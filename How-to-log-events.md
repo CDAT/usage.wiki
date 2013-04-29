@@ -97,7 +97,7 @@ Logging a normal action:
     >>> data['platform_version'] = platform.uname()[2]
     >>> data['hashed_hostname'] = hashlib.sha1(platform.uname()[1]).hexdigest()
     >>> data['hashed_username'] = hashlib.sha1(os.getlogin()).hexdigest()
-    >>> data['suruce'] = 'UV-CDAT'
+    >>> data['source'] = 'UV-CDAT'
     >>> data['source_version'] = '1.2.0'
     >>> data['action'] = 'testing'
     >>>
