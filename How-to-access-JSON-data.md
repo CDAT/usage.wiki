@@ -1,5 +1,9 @@
+
+# Public API
+You do not need to be logged-in to use any of these.
+
 ## Countries:
-### Normal:
+#### Normal:
 `http://uv-cdat.llnl.gov/UVCDATUsage/log/json/country/`
 
     {   "countries": 
@@ -9,7 +13,7 @@
     }
  
 
-### Last 3 days:  
+#### Last 3 days:  
 `uv-cdat.llnl.gov/UVCDATUsage/log/json/country/?days=3`
 
     {   "countries": 
@@ -21,7 +25,7 @@
 
 
 ## Domains:
-### Normal:
+#### Normal:
 
 `http://uv-cdat.llnl.gov/UVCDATUsage/log/json/domain/`
 
@@ -35,7 +39,7 @@
     }
 
 
-### Last 1 day:
+#### Last 1 day:
 `http://uv-cdat.llnl.gov/UVCDATUsage/log/json/domain/?days=1`
 
     {   "domains": 
@@ -49,7 +53,7 @@
 
 
 ## Platforms:
-### Normal:
+#### Normal:
 `http://uv-cdat.llnl.gov/UVCDATUsage/log/json/platform/`
 
     {   "platforms": 
@@ -58,7 +62,7 @@
         ]
     }
 
-### Last 2 days:
+#### Last 2 days:
 `http://uv-cdat.llnl.gov/UVCDATUsage/log/json/platform/?days=2`
 
     {   "platforms": 
@@ -67,7 +71,7 @@
         ]
     }
 
-### Detailed:
+#### Detailed:
 `http://uv-cdat.llnl.gov/UVCDATUsage/log/json/platform/details/`
 
     {   "detailedPlatforms": 
@@ -81,7 +85,7 @@
         ]
     }
 
-### Last 1 day (detailed):
+#### Last 1 day (detailed):
 `http://uv-cdat.llnl.gov/UVCDATUsage/log/json/platform/details/?days=1`
 
     {   "detailedPlatforms": 
@@ -94,7 +98,7 @@
     }
 
 ## Sources:
-### Normal:
+#### Normal:
 `http://uv-cdat.llnl.gov/UVCDATUsage/log/json/source/`
 
     {   "sources": 
@@ -104,11 +108,94 @@
         ]
     }
 
-### Last 4 days:
+#### Last 4 days:
 `http://uv-cdat.llnl.gov/UVCDATUsage/log/json/source/?days=4`
+
     {   "sources": 
         [   ["CDAT", 98], 
             ["UV-CDAT", 92], 
             ["CMAKE", 16]
+        ]
+    }
+
+#### Detailed:
+`http://uv-cdat.llnl.gov/UVCDATUsage/log/json/source/details/`
+
+    {   "detailedSources": 
+        [   ["CDAT", "1.3.0", 449], 
+            ["UV-CDAT", "1.3.0", 339], 
+            ["CMAKE", "abae1ecebdd89749a48be604548d49092cdafc1b", 22], 
+            ["CMAKE", "7ca090681a86f6c849cfc3d8f3fd772146c8fe86", 11], 
+            ["CMAKE", "b4bc2825f48da4fa420d5f46ad7810f9ec4b0b23", 29]
+        ]
+    }
+
+#### Last 2 days (detailed):
+`http://uv-cdat.llnl.gov/UVCDATUsage/log/json/source/details/?days=2`
+
+    {   "detailedSources": 
+        [   ["CDAT", "1.3.0", 180], 
+            ["UV-CDAT", "1.3.0", 127], 
+            ["CMAKE", "abae1ecebdd89749a48be604548d49092cdafc1b", 7], 
+            ["CMAKE", "b4bc2825f48da4fa420d5f46ad7810f9ec4b0b23", 15], 
+            ["CMAKE", "7ca090681a86f6c849cfc3d8f3fd772146c8fe86", 1]
+        ]
+    }
+
+
+
+# Private API
+You must be logged-in to access this data. If you are not authenticated, you will get a 404.
+
+## 200 Most Recent Log Events
+`http://uv-cdat.llnl.gov/UVCDATUsage/log/json/eventlist/`
+
+    {   "logs":
+        [   {   "domain": "llnl.gov", 
+                "source": "CDAT v1.3.0", 
+                "platform": "Linux v2.6.32-279.9.1.e", 
+                "location": "Livermore, US", 
+                "date": "2013-04-29 15:03:05", 
+                "action": "genutil.StringConstructor"
+            }, {
+                "domain": "llnl.gov", 
+                "source": "CDAT v1.3.0", 
+                "platform": "Linux v2.6.32-279.9.1.e", 
+                "location": "Livermore, US", 
+                "date": "2013-04-29 15:03:04", 
+                "action": "genutil"
+            }
+        ]
+    }
+
+## 100 Most Recent Error Events
+`http://uv-cdat.llnl.gov/UVCDATUsage/log/json/errorlist/`
+
+    {   "errors":
+        [   {   
+                "stacktrace": "Traceback (most recent call last):\n  File \"/export/fedorthurman1/uvcdat/2012-02-20/vistrails/vistrails/uvcdat.py\", line 83, in <module> -----TRUNCATED FOR BREVITY-----, 
+                "domain": "llnl.gov", 
+                "description": "Testing and stuff", 
+                "source": "Testing v1.0", 
+                "executionlog": "manage.py shell", 
+                "usercomments": "I'm performing a test.", 
+                "platform": "Linux v2.6.18-128.el5", 
+                "location": "Livermore, US", 
+                "date": "2013-04-29 17:10:28", 
+                "id": 1, 
+                "severity": "DEBUG"
+            }, {
+                "stacktrace": "pretend this is another stacktrace",
+                "domain": "llnl.gov", 
+                "description": "HTTP 400 Invalid Request", 
+                "source": "UV-CDAT v1.3.0", 
+                "executionlog": "", 
+                "usercomments": "I'm performing another test.", 
+                "platform": "Linux v2.6.18-128.el5", 
+                "location": "Livermore, US", 
+                "date": "2013-04-29 17:12:03", 
+                "id": 2, 
+                "severity": "FATAL"
+            }
         ]
     }
