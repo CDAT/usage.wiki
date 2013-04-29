@@ -1,3 +1,4 @@
+Aggregate log data is publicly available. More specific log data is restricted to authenticated users.
 
 # Public API
 You do not need to be logged-in to use any of these.
