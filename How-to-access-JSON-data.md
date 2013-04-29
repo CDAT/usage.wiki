@@ -5,6 +5,7 @@ You do not need to be logged-in to use any of these.
 
 ## Countries:
 #### Normal:
+["2 letter country code", count]
 `http://uv-cdat.llnl.gov/UVCDATUsage/log/json/country/`
 
     {   "countries": 
@@ -27,6 +28,7 @@ You do not need to be logged-in to use any of these.
 
 ## Domains:
 #### Normal:
+["domain name", count]
 
 `http://uv-cdat.llnl.gov/UVCDATUsage/log/json/domain/`
 
@@ -55,6 +57,7 @@ You do not need to be logged-in to use any of these.
 
 ## Platforms:
 #### Normal:
+["operating system", count] (note: "Darwin" == OSX)
 `http://uv-cdat.llnl.gov/UVCDATUsage/log/json/platform/`
 
     {   "platforms": 
@@ -73,6 +76,7 @@ You do not need to be logged-in to use any of these.
     }
 
 #### Detailed:
+["operating system", "operating system version", count]
 `http://uv-cdat.llnl.gov/UVCDATUsage/log/json/platform/details/`
 
     {   "detailedPlatforms": 
@@ -100,6 +104,7 @@ You do not need to be logged-in to use any of these.
 
 ## Sources:
 #### Normal:
+["source name", count]
 `http://uv-cdat.llnl.gov/UVCDATUsage/log/json/source/`
 
     {   "sources": 
@@ -120,6 +125,7 @@ You do not need to be logged-in to use any of these.
     }
 
 #### Detailed:
+["source name", "source version", count]
 `http://uv-cdat.llnl.gov/UVCDATUsage/log/json/source/details/`
 
     {   "detailedSources": 
