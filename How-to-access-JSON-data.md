@@ -6,6 +6,7 @@ You do not need to be logged-in to use any of these.
 ## Countries:
 #### Normal:
 ["2 letter country code", count]
+
 `http://uv-cdat.llnl.gov/UVCDATUsage/log/json/country/`
 
     {   "countries": 
@@ -16,6 +17,8 @@ You do not need to be logged-in to use any of these.
  
 
 #### Last 3 days:  
+["2 letter country code", count]
+
 `uv-cdat.llnl.gov/UVCDATUsage/log/json/country/?days=3`
 
     {   "countries": 
@@ -43,6 +46,8 @@ You do not need to be logged-in to use any of these.
 
 
 #### Last 1 day:
+["domain name", count]
+
 `http://uv-cdat.llnl.gov/UVCDATUsage/log/json/domain/?days=1`
 
     {   "domains": 
@@ -57,7 +62,8 @@ You do not need to be logged-in to use any of these.
 
 ## Platforms:
 #### Normal:
-["operating system", count] (note: "Darwin" == OSX)
+["operating system", count]
+
 `http://uv-cdat.llnl.gov/UVCDATUsage/log/json/platform/`
 
     {   "platforms": 
@@ -67,6 +73,8 @@ You do not need to be logged-in to use any of these.
     }
 
 #### Last 2 days:
+["operating system", count]
+
 `http://uv-cdat.llnl.gov/UVCDATUsage/log/json/platform/?days=2`
 
     {   "platforms": 
@@ -77,6 +85,7 @@ You do not need to be logged-in to use any of these.
 
 #### Detailed:
 ["operating system", "operating system version", count]
+
 `http://uv-cdat.llnl.gov/UVCDATUsage/log/json/platform/details/`
 
     {   "detailedPlatforms": 
@@ -91,6 +100,8 @@ You do not need to be logged-in to use any of these.
     }
 
 #### Last 1 day (detailed):
+["operating system", "operating system version", count]
+
 `http://uv-cdat.llnl.gov/UVCDATUsage/log/json/platform/details/?days=1`
 
     {   "detailedPlatforms": 
@@ -105,6 +116,7 @@ You do not need to be logged-in to use any of these.
 ## Sources:
 #### Normal:
 ["source name", count]
+
 `http://uv-cdat.llnl.gov/UVCDATUsage/log/json/source/`
 
     {   "sources": 
@@ -115,6 +127,8 @@ You do not need to be logged-in to use any of these.
     }
 
 #### Last 4 days:
+["source name", count]
+
 `http://uv-cdat.llnl.gov/UVCDATUsage/log/json/source/?days=4`
 
     {   "sources": 
@@ -126,6 +140,7 @@ You do not need to be logged-in to use any of these.
 
 #### Detailed:
 ["source name", "source version", count]
+
 `http://uv-cdat.llnl.gov/UVCDATUsage/log/json/source/details/`
 
     {   "detailedSources": 
@@ -138,6 +153,8 @@ You do not need to be logged-in to use any of these.
     }
 
 #### Last 2 days (detailed):
+["source name", "source version", count]
+
 `http://uv-cdat.llnl.gov/UVCDATUsage/log/json/source/details/?days=2`
 
     {   "detailedSources": 
