@@ -114,30 +114,7 @@ You do not need to be logged-in to use any of these.
     }
 
 ## Sources:
-#### Normal:
-["source name", count]
-
-`http://uv-cdat.llnl.gov/UVCDATUsage/log/json/source/`
-
-    {   "sources": 
-        [   ["CDAT", 98], 
-            ["UV-CDAT", 92], 
-            ["CMAKE", 16]
-        ]
-    }
-
-#### Last 4 days:
-["source name", count]
-
-`http://uv-cdat.llnl.gov/UVCDATUsage/log/json/source/?days=4`
-
-    {   "sources": 
-        [   ["CDAT", 98], 
-            ["UV-CDAT", 92], 
-            ["CMAKE", 16]
-        ]
-    }
-
+Note: the "Detailed" views now count by unique machines that have used that version. The "Normal" views still count by each LogEvent from a source, and should therefore not be used.
 #### Detailed:
 ["source name", "source version", count]
 
@@ -166,6 +143,50 @@ You do not need to be logged-in to use any of these.
         ]
     }
 
+#### Date range (detailed):
+Notes:
+
+* This option is over-ridden by `?days`. Do not try specifying both `?days=<num>` and `?startdate=<num>&enddate=<num>`
+* `startdate` is optional. If left out, it will default to a time about 300 years ago.
+* `enddate` is optional. If left out, it will default to tomorrow.
+ 
+Format: ["source name", "source version", count]
+
+Between 8:00am June 6th, 2013 and 9:00pm June 8th, 2013:
+`http://uv-cdat.llnl.gov/UVCDATUsage/log/json/source/details/?startdate=201306060800&enddate=201306082100`  
+Where each date takes the form: `YYYYMMDDhhmm` (Year, month, day, hour, minute)
+
+    {   "detailedSources": 
+        [   ["CDAT", "1.3.0", 27], 
+            ["UV-CDAT", "1.3.0", 250], 
+            ["CMAKE", "abae1ecebdd89749a48be604548d49092cdafc1b", 4], 
+            ["CMAKE", "b4bc2825f48da4fa420d5f46ad7810f9ec4b0b23", 1]  
+        ]
+    }
+
+#### Normal: (deprecated. You probably want to use the detailed view instead, as it counts things properly)
+["source name", count]
+
+`http://uv-cdat.llnl.gov/UVCDATUsage/log/json/source/`
+
+    {   "sources": 
+        [   ["CDAT", 98], 
+            ["UV-CDAT", 92], 
+            ["CMAKE", 16]
+        ]
+    }
+
+#### Last 4 days:(deprecated. You probably want to use the detailed view instead, as it counts things properly)
+["source name", count]
+
+`http://uv-cdat.llnl.gov/UVCDATUsage/log/json/source/?days=4`
+
+    {   "sources": 
+        [   ["CDAT", 98], 
+            ["UV-CDAT", 92], 
+            ["CMAKE", 16]
+        ]
+    }
 
 
 # Private API
