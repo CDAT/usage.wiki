@@ -1,5 +1,15 @@
 Aggregate log data is publicly available. More specific log data is restricted to authenticated users.
 
+Bolded entries have been updated to count the relevant statistic (in pretty much every case, it counts by Machine).
+Non-Bolded entries have not been updated yet, so they show the total number of LogEvents.
+
+* **Country: Number of unique Machines with IP's from a country**
+* **Platform: Number of unique Machines using that platform**
+* **Platform Detailed: Number of unique Machines using that platform**
+* **Source Detailed: Number of unique Machines running that version of the software**
+* Source: Number of LogEvents from that Source
+* Domain: Number of LogEvents from that Domain
+
 # Public API
 You do not need to be logged-in to use any of these.
 
